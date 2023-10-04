@@ -16,7 +16,7 @@ proceso no es necesario para guardar los ajustes que se hacen en los
 archivos de configuración.
 
 Para poder realizar la instalación es necesario tener acceso al
-repositorio del código del programa, tener instalado** Unity versión mínima 2018.4 LTS** y tener instalado **Visual Studio 2019/2020**. Para una
+repositorio del código del programa, tener instalado **Unity versión mínima 2018.4 LTS** y tener instalado **Visual Studio 2019/2020**. Para una
 guía más detallada, consulte la documentación oficial .
 
 Tras descargar el código de la aplicación, se deberá abrir como proyecto
