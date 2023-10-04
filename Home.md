@@ -1,1 +1,1 @@
-Welcome to the VirManDC wiki!
+Bienvenido a la wiki de VirManDC. Estos documentos son Work In Progress (WIP), puede encontrar una versión más completa y detallada con imágenes en la memoria en formato PDF que se encuentra en la raíz de este repositorio.
