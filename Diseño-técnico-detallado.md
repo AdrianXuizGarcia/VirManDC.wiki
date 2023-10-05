@@ -1,9 +1,11 @@
 # Diseño técnico
 
+> **Warning**  
+> Para un mayor detalle, consultar la memoria que se encuentra en la raíz del repositorio.
+
 <span class="lettrine">E</span><span class="smallcaps">n</span> esta
 página de la wiki se expone el diseño final de la aplicación, específicamente
 desde el punto de vista técnico.
-Para un mayor detalle, consultar la memoria que se encuentra en la raíz del repositorio.
 
 ## Metodología de la implementación
 
@@ -128,7 +130,7 @@ Aunque no forme parte de la carpeta del proyecto, es importante la
 carpeta *ConfigurationFiles*, encargada de contener los archivos XML y
 Json necesarios para la correcta ejecución de la aplicación.
 Esta carpeta
-deberá ir en la ruta de *Persistent Data Folder*, que varía
+deberá ir en la ruta de *Persistent Data Folder*[^1], que varía
 dependiendo del dispositivo en el que se ejecuta la aplicación.
 
 ### Jerarquía de objetos de Unity
@@ -286,7 +288,7 @@ Se ha utilizado una implementación básica de un algoritmo de cifrado
 basado en el AES, concretamente mediante Rijndael
 , cuya fuente original se encuentra en *StackOverflow* .
 
-Se aplica una codificación en base64 que incluye bytes Salt[2] y IV[3]
+Se aplica una codificación en base64 que incluye bytes Salt[^2] y IV[^3]
 generados al azar, otorgando así a la codificación de un sencillo pero
 eficaz sistema de cifrado. Desde la llamada a la función, bastará con
 otorgar el texto a cifrar y la frase de cifrado, que estará embebida en
@@ -950,18 +952,20 @@ detectado estará disponible para el usuario en la plataforma, sin tener
 que depender de ficheros de registros adicionales o depuración de la
 aplicación desde los entornos de desarrollo.
 
-[1] La Carpeta de Datos Persistentes es el directorio en el que se
+[[Vuelta al inicio](#diseño-técnico)]  
+
+[^1]: La Carpeta de Datos Persistentes es el directorio en el que se
 almacena para cada aplicación los archivos que se quieren conservar al
 acabar la ejecución de la aplicación. Varía según el dispositivo en el
 que se ejecute.
 
-[2] En criptografía, salt es un conjunto de bits aleatorios que se usan
+[^2]: En criptografía, salt es un conjunto de bits aleatorios que se usan
 como una de las entradas en una función derivadora de claves, que
 complican los ataques de diccionario que cifran cada una de las entradas
 del mismo: cada bit de salt duplica la cantidad de almacenamiento y
 computación requeridas
 
-[3] En criptografía, el Vector de Inicialización (IV en inglés), se
+[^3]: En criptografía, el Vector de Inicialización (IV en inglés), se
 emplea para que un texto encriptado varias veces con la misma clave no
 siempre resulte en la misma cadena de texto
 
