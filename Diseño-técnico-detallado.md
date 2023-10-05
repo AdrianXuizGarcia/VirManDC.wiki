@@ -1,15 +1,9 @@
 # Diseño técnico
 
-<span class="lettrine">E</span><span class="smallcaps">n</span> este
-capítulo se expone el diseño final de la aplicación, específicamente
+<span class="lettrine">E</span><span class="smallcaps">n</span> esta
+página de la wiki se expone el diseño final de la aplicación, específicamente
 desde el punto de vista técnico.
 Para un mayor detalle, consultar la memoria que se encuentra en la raíz del repositorio.
-
-## Introducción
-
-Una vez se ha descrito el funcionamiento de la aplicación y cuál es su
-diseño funcional final, se procede a describir los detalles en cuanto al
-diseño técnico del mismo.
 
 ## Metodología de la implementación
 
