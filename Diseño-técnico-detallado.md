@@ -1,6 +1,6 @@
 # Diseño técnico
 
-> **Warning**  
+> [!NOTE] 
 > Para un mayor detalle, consultar la memoria que se encuentra en la raíz del repositorio.
 
 <span class="lettrine">E</span><span class="smallcaps">n</span> esta
